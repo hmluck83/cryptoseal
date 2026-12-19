@@ -1,0 +1,23 @@
+# 빌드 산출물
+*.exe
+*.test
+*.out
+
+# 실행 산출물 및 비밀값 (개인키, 지분, 컨테이너)
+# 루트에만 적용: internal/audit 소스가 제외되지 않도록 앞에 / 를 붙인다
+/keys/
+/shares/
+/audit/
+*.key
+*.sealed
+*.raw
+share_[IST].json
+
+# 설계 문서 (논문 투고 전 비공개)
+/doc/
+
+# Code Agent
+AGENTS.md
+.agents/
+.claude/
+
